@@ -1,4 +1,4 @@
-## hey, i'm Josh 👋
+## local-first dev, always learning
 
 **Applied AI & automation** — building tools and workflows that actually work. Local-first, privacy-aware.
 
