@@ -10,7 +10,8 @@
 
 </body>
 </html>
-<h3>Just started this github journey... Will continue to add more later! ^_^</h3>
+<h3>Just another trashy, vibe coding, slop producing, AI enthusiast with imposter syndrome. Here to share ideas in the hopes that maybe someone else can make them better. I do review code, but it's a slow painful process. Feel free to message me, can't promise I will answer right away, but it's always nice conversing with other humans who know what they are doing (or have no idea like myself - I don't judge).  ^_^ Take care and happy vibin'!>
+</h3>
 
 <!---
 gfiddle/gfiddle is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
