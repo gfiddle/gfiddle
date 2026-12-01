@@ -1,19 +1,20 @@
+## hey, i'm Josh 👋
 
-<html lang="en">
-<head>
+**Applied AI & automation** — building tools and workflows that actually work. Local-first, privacy-aware.
 
-<body>
-  <!-- content here... -->
+### 🔧 what i'm doing now
+- **Bot or Not** — daily AI-safety content across platforms. Keeping it real about what AI can and can't do.
+- **Stanwood AI practice** — applied automation, AI integration, and custom tooling for small businesses and makers.
+- Learning **PLC programming** (Rockwell) on the side — industrial automation's the next frontier.
+- Still vibing with code, still learning, still shipping.
 
-<h1>Hello and welcome to one of my small slices of the internet</h1>
+### 🛠 the stack
+`Python` • `LLMs / local AI` • `automation` • `HTML/CSS/JS` • `Shell` • `Rockwell PLC`
 
+### 📫 connect
+- **iMessage:** happy to chat
+- **DMs open** on here — I'll get back to you.
 
-</body>
-</html>
-<h3>Just another trashy, vibe coding, slop producing, AI enthusiast with imposter syndrome. Here to share ideas in the hopes that maybe someone else can make them better. I do review code, but it's a slow painful process. Feel free to message me, can't promise I will answer right away, but it's always nice conversing with other humans who know what they are doing (or have no idea like myself - I don't judge).  ^_^ Take care and happy vibin'!>
-</h3>
+---
 
-<!---
-gfiddle/gfiddle is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+> *"Build it locally first."*
