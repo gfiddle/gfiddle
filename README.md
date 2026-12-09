@@ -9,7 +9,7 @@
 - Still vibing with code, still learning, still shipping.
 
 ### 🛠 the stack
-`Python` • `LLMs / local AI` • `automation` • `HTML/CSS/JS` • `Shell` • `Rockwell PLC`
+`Python` • `LLMs / local AI` • `automation` • `HTML/CSS/JS` • `Swift` • `Shell` • `Rockwell PLC`
 
 ### 📫 connect
 - **DMs open** here — I'll get back to you.
